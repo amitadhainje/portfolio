@@ -22,11 +22,11 @@ const PROJECTS = [
     link: 'https://github.com/amitadhainje/GenerativeAI/blob/main/notebooks/ASSIGNMENT-1-Scrape_Website_And_Summarize.ipynb',
   },
   {
-    emoji: '🏗️',
-    title: 'Big Data Pipeline',
-    desc: 'End-to-end scalable data pipeline built on Hadoop and Databricks for processing large-scale datasets with real-time analytics.',
-    tags: ['Hadoop', 'Databricks', 'Spark', 'Cloudera'],
-    link: 'https://github.com/amitadhainje',
+    emoji: '🤖',
+    title: 'Machine Learning',
+    desc: 'Hands-on ML notebooks covering supervised learning, neural networks, and NLP — from fundamentals to end-to-end projects.',
+    tags: ['Python', 'Scikit-learn', 'Neural Networks', 'NLP'],
+    link: 'https://github.com/amitadhainje/Machine-Learning',
   },
 ];
 
