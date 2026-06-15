@@ -15,11 +15,11 @@ const PROJECTS = [
     link: 'https://github.com/amitadhainje',
   },
   {
-    emoji: '📈',
-    title: 'Stock Market Analyzer',
-    desc: 'ML-powered stock price prediction and market analysis tool using historical data, technical indicators, and sentiment analysis.',
-    tags: ['Python', 'TensorFlow', 'Pandas', 'Scikit-learn'],
-    link: 'https://github.com/amitadhainje',
+    emoji: '🌐',
+    title: 'Website Summarizer',
+    desc: 'Generative AI tool that scrapes website content and produces concise summaries using large language models.',
+    tags: ['Python', 'GenerativeAI', 'Web Scraping', 'LLM'],
+    link: 'https://github.com/amitadhainje/GenerativeAI/blob/main/notebooks/ASSIGNMENT-1-Scrape_Website_And_Summarize.ipynb',
   },
   {
     emoji: '🏗️',
