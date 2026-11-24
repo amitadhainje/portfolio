@@ -1,3 +1,18 @@
+const FEATURED = {
+  emoji: '📈',
+  title: 'Stock Screener (NSE India)',
+  desc: 'A full-stack stock screening platform for the Indian equity market that tracks the Nifty 500 and F&O universe, powered by live market data from Zerodha Kite Connect.',
+  highlights: [
+    'Technical signals — Bollinger Bands, SMA crossovers, RSI and relative alpha — across hourly, 4-hour, daily and weekly timeframes via scheduled data pipelines',
+    'F&O open-interest screener with buildup detection and alerts, plus chart-pattern detection',
+    'Custom 4-way data-accuracy testing framework built on pytest and Playwright',
+    'Deployed on Railway (backend) and Vercel (frontend)',
+  ],
+  tags: ['FastAPI', 'React', 'PostgreSQL', 'APScheduler', 'Kite Connect', 'pytest', 'Playwright', 'Railway', 'Vercel'],
+  // TODO: replace with the actual repo / live demo URL
+  link: 'https://github.com/amitadhainje',
+};
+
 const PROJECTS = [
   {
     emoji: '🤖',
@@ -39,6 +54,25 @@ export default function Projects() {
         <p className="section-sub">Things I've built with AI & data</p>
       </div>
       <div className="projects-grid">
+        <div className="project-card project-featured">
+          <span className="featured-badge">🚀 Featured Project</span>
+          <div className="project-emoji">{FEATURED.emoji}</div>
+          <h3 className="project-title">{FEATURED.title}</h3>
+          <p className="project-desc">{FEATURED.desc}</p>
+          <ul className="featured-highlights">
+            {FEATURED.highlights.map((h) => (
+              <li key={h}>{h}</li>
+            ))}
+          </ul>
+          <div className="project-tags">
+            {FEATURED.tags.map((t) => (
+              <span key={t} className="tag">{t}</span>
+            ))}
+          </div>
+          <a href={FEATURED.link} target="_blank" rel="noopener noreferrer" className="project-link">
+            View on GitHub →
+          </a>
+        </div>
         {PROJECTS.map(({ emoji, title, desc, tags, link }) => (
           <div key={title} className="project-card">
             <div className="project-emoji">{emoji}</div>
