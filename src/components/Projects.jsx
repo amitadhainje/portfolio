@@ -1,5 +1,13 @@
 const PROJECTS = [
   {
+    emoji: '📈',
+    title: 'Stock Screener (NSE India)',
+    desc: 'Full-stack screening platform for the Nifty 500 and F&O segment. It runs scheduled pipelines that compute technical signals (Bollinger Bands, SMA crossovers, RSI) across 4 timeframes, plus an F&O open-interest screener with alerts and chart-pattern detection.',
+    tags: ['Python', 'FastAPI', 'React', 'PostgreSQL', 'Kite Connect'],
+    link: 'https://stock-screening-alpha.vercel.app',
+    linkLabel: 'View Live App →',
+  },
+  {
     emoji: '🤖',
     title: 'AI Agent Framework',
     desc: 'Autonomous multi-agent system built with LangChain for automated task orchestration, web research, and intelligent decision-making workflows.',
@@ -39,7 +47,7 @@ export default function Projects() {
         <p className="section-sub">Things I've built with AI & data</p>
       </div>
       <div className="projects-grid">
-        {PROJECTS.map(({ emoji, title, desc, tags, link }) => (
+        {PROJECTS.map(({ emoji, title, desc, tags, link, linkLabel }) => (
           <div key={title} className="project-card">
             <div className="project-emoji">{emoji}</div>
             <h3 className="project-title">{title}</h3>
@@ -50,7 +58,7 @@ export default function Projects() {
               ))}
             </div>
             <a href={link} target="_blank" rel="noopener noreferrer" className="project-link">
-              View on GitHub →
+              {linkLabel || 'View on GitHub →'}
             </a>
           </div>
         ))}
